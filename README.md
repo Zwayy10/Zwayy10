@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Zwayy10
-- 👀 I’m interested in Cibersecurity
+- 👀 I’m interested in Cybersecurity
 - 🌱 I’m currently learning Security Information and Network
 - 💞️ I’m looking to collaborate on my profession
 - 📫 How to reach me bkalebe24@gmail.com and my linkedin www.linkedin.com/in/kalebeborges
